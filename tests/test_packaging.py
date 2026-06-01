@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import subprocess
 import sys
+import tomllib
 from pathlib import Path
 
 from typer.testing import CliRunner
@@ -15,6 +16,22 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
 def test_package_import_exposes_version() -> None:
     assert tidyx.__version__ == "0.1.0"
+
+
+def test_pyproject_distribution_metadata() -> None:
+    pyproject = tomllib.loads((PROJECT_ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+
+    assert pyproject["project"]["name"] == "tidyx-cli"
+    assert pyproject["project"]["version"] == "0.1.0"
+    assert pyproject["project"]["scripts"]["tidyx"] == "tidyx.cli:app"
+
+
+def test_readme_documents_pipx_install() -> None:
+    readme = (PROJECT_ROOT / "README.md").read_text(encoding="utf-8")
+
+    assert "pipx install tidyx-cli" in readme
+    assert "pipx upgrade tidyx-cli" in readme
+    assert "pipx uninstall tidyx-cli" in readme
 
 
 def test_cli_version_works() -> None:

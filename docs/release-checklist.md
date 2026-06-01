@@ -1,6 +1,7 @@
 # Release Checklist
 
-Use this checklist before tagging a TidyX release.
+Use this checklist before tagging a TidyX release. The PyPI distribution name is
+`tidyx-cli`; the installed CLI command is `tidyx`.
 
 1. Confirm the version in `tidyx/__init__.py` and `pyproject.toml`.
 2. Run tests:
@@ -31,6 +32,7 @@ Use this checklist before tagging a TidyX release.
 
    ```bash
    tidyx --version
+   tidyx --help
    ```
 
 7. Create a demo folder:
@@ -64,3 +66,4 @@ Use this checklist before tagging a TidyX release.
     ```
 
 13. Create the GitHub release from the tag.
+14. Follow `docs/pypi-publish-checklist.md` when publishing to PyPI.

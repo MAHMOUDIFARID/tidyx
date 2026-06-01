@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "tidyx"
+name = "tidyx-cli"
 version = "0.1.0"
 description = "A safe folder-cleaner and file-organizer CLI."
 readme = "README.md"
@@ -43,6 +43,7 @@ tidyx = "tidyx.cli:app"
 
 [project.urls]
 Homepage = "https://github.com/MAHMOUDIFARID/tidyx"
+Repository = "https://github.com/MAHMOUDIFARID/tidyx"
 Issues = "https://github.com/MAHMOUDIFARID/tidyx/issues"
 
 [tool.hatch.build.targets.wheel]

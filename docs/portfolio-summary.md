@@ -2,6 +2,8 @@
 
 TidyX is a Python CLI for safely cleaning, organizing, renaming, analyzing, and deduplicating messy folders. It solves a common desktop problem: people want cleaner directories, but file automation can be risky when tools delete, overwrite, or move files without a clear recovery path.
 
+The project is prepared for PyPI as the `tidyx-cli` distribution while exposing a concise `tidyx` command for users.
+
 ## Technical Highlights
 
 - Built with Typer for a clean command-line interface and Rich for readable terminal output.

@@ -25,7 +25,38 @@ TidyX is a Python CLI that scans folders, organizes files by type, normalizes me
 
 ## Installation
 
-From source:
+Recommended install with `pipx`:
+
+```bash
+pipx install tidyx-cli
+```
+
+Verify installation:
+
+```bash
+tidyx --version
+tidyx --help
+```
+
+Upgrade:
+
+```bash
+pipx upgrade tidyx-cli
+```
+
+Uninstall:
+
+```bash
+pipx uninstall tidyx-cli
+```
+
+Install from a GitHub release tag:
+
+```bash
+pipx install git+https://github.com/MAHMOUDIFARID/tidyx.git@v0.1.0
+```
+
+Install from source:
 
 ```bash
 git clone https://github.com/MAHMOUDIFARID/tidyx.git
@@ -43,19 +74,6 @@ With `pipx` from a local checkout:
 
 ```bash
 pipx install .
-```
-
-With `pipx` from a Git repository:
-
-```bash
-pipx install git+https://github.com/MAHMOUDIFARID/tidyx.git
-```
-
-Check the installed CLI:
-
-```bash
-tidyx --version
-tidyx --help
 ```
 
 Python module execution also works:
