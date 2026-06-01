@@ -1,0 +1,16 @@
+categories:
+  Documents:
+    - .md
+    - .rst
+rules:
+  ".pdf": "Documents/PDFs"
+  ".docx": "Documents/Word"
+  ".jpg": "Media/Images"
+  ".png": "Media/Images"
+  ".mp4": "Media/Videos"
+ignore:
+  - "*.tmp"
+  - "*.bak"
+  - "node_modules/*"
+rename:
+  style: "kebab"

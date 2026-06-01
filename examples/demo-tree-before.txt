@@ -1,0 +1,9 @@
+demo-downloads/
+  My File (FINAL)!!.PDF
+  family photo.JPG
+  budget.xlsx
+  clip.mp4
+  archive.zip
+  notes.tmp
+  node_modules/
+    package.txt

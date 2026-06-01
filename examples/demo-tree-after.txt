@@ -1,0 +1,18 @@
+demo-downloads/
+  notes.tmp
+  node_modules/
+    package.txt
+  Documents/
+    PDFs/
+      my-file-final.pdf
+  Media/
+    Images/
+      family-photo.jpg
+    Videos/
+      clip.mp4
+  Spreadsheets/
+    budget.xlsx
+  Archives/
+    archive.zip
+  .tidyx/
+    history.json
