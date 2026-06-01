@@ -42,8 +42,8 @@ dev = [
 tidyx = "tidyx.cli:app"
 
 [project.urls]
-Homepage = "https://github.com/example/tidyx"
-Issues = "https://github.com/example/tidyx/issues"
+Homepage = "https://github.com/MAHMOUDIFARID/tidyx"
+Issues = "https://github.com/MAHMOUDIFARID/tidyx/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["tidyx"]

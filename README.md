@@ -1,5 +1,11 @@
 # TidyX
 
+[![Python](https://img.shields.io/badge/python-3.11%2B-blue)](https://www.python.org/)
+[![CI](https://github.com/MAHMOUDIFARID/tidyx/actions/workflows/ci.yml/badge.svg)](https://github.com/MAHMOUDIFARID/tidyx/actions/workflows/ci.yml)
+[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Ruff](https://img.shields.io/badge/code%20style-ruff-46a6ff)](https://docs.astral.sh/ruff/)
+[![Version](https://img.shields.io/badge/version-v0.1.0-orange)](CHANGELOG.md)
+
 **A safe, undoable folder cleaner for people who want organized files without risky automation.**
 
 TidyX is a Python CLI that scans folders, organizes files by type, normalizes messy filenames, detects duplicates, and reports storage usage. It is designed around conservative file handling: no deletes, no overwrites, dry runs, skipped hidden files, skipped symlinks, and JSON operation history for undo.
@@ -22,7 +28,7 @@ TidyX is a Python CLI that scans folders, organizes files by type, normalizes me
 From source:
 
 ```bash
-git clone https://github.com/example/tidyx.git
+git clone https://github.com/MAHMOUDIFARID/tidyx.git
 cd tidyx
 python -m pip install .
 ```
@@ -42,7 +48,7 @@ pipx install .
 With `pipx` from a Git repository:
 
 ```bash
-pipx install git+https://github.com/example/tidyx.git
+pipx install git+https://github.com/MAHMOUDIFARID/tidyx.git
 ```
 
 Check the installed CLI:
@@ -56,6 +62,49 @@ Python module execution also works:
 
 ```bash
 python -m tidyx --help
+```
+
+## Quick Demo
+
+Before:
+
+```text
+demo/
+  report.pdf
+  vacation.JPG
+  budget.xlsx
+  installer.exe
+  mystery.bin
+```
+
+Preview first:
+
+```bash
+tidyx clean ./demo --dry-run
+```
+
+Apply the organization:
+
+```bash
+tidyx clean ./demo
+```
+
+After:
+
+```text
+demo/
+  Documents/
+    report.pdf
+  Images/
+    vacation.JPG
+  Installers/
+    installer.exe
+  Spreadsheets/
+    budget.xlsx
+  Unknown/
+    mystery.bin
+  .tidyx/
+    history.json
 ```
 
 ## Commands
