@@ -70,7 +70,7 @@ def test_rename_skips_hidden_files_and_symlinks_by_default(tmp_path: Path) -> No
     rename_directory(tmp_path, dry_run=False)
 
     assert hidden.exists()
-    assert symlink.exists()
+    assert symlink.is_symlink()
     assert not (tmp_path / "linked-file.txt").exists()
 
 
